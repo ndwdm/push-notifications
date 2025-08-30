@@ -1,0 +1,38 @@
+{
+    "aps": {
+        "alert": {
+            "title": "New Coffee Alert ☕️",
+            "body": "Your fresh beans are ready for pickup!",
+            "title-loc-key": "MESSAGE_TITLE",
+            "loc-key": "MESSAGE_BODY",
+            "loc-args": [
+                "User",
+                "message"
+            ],
+        },
+        "badge": 3,
+        "sound": "default",
+    },
+    "event": {
+        "id": 11235,
+        "read": false,
+        "created": "2025-08-22T17:31:54+03:00",
+        "service": "general",
+        "kind": "payment",
+        "promo": null,
+        "navigation": {
+            "user_id": 1123,
+            "date": ""
+        },
+        "attachments": [],
+        "body": "",
+        "sound": "default"
+    },
+    "data": {
+        "action": "point_details",
+        "notificationId": 0
+    },
+    "pointID": 1123,
+    "customKey": "customValue",
+    "Simulator Target Bundle": "com.yourdomain.app",
+}
